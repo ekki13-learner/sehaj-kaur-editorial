@@ -45,24 +45,31 @@ export const Hero: React.FC = () => {
               initial={{ opacity: 0, y: 16 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.65, ease: [0.22, 1, 0.36, 1] }}
-              className="mb-6 inline-flex items-center gap-2.5 rounded-full border border-[#D9AEB9]/60 bg-white/80 px-4 py-1.5 text-[11px] font-semibold uppercase tracking-[0.22em] text-[#8F435D] shadow-[0_6px_20px_-14px_rgba(143,67,93,0.4)] backdrop-blur-sm"
+              className="mb-3 inline-flex items-center gap-2.5 rounded-full border border-[#D9AEB9]/60 bg-white/80 px-4 py-1.5 text-[11px] font-semibold uppercase tracking-[0.22em] text-[#8F435D] shadow-[0_6px_20px_-14px_rgba(143,67,93,0.4)] backdrop-blur-sm"
             >
               <EditorialStar className="h-3 w-3 text-[#8F435D]" />
-              <span>Hello, I&apos;m Sehaj</span>
+              <span>Hello, I&apos;m</span>
             </motion.div>
+
+            {/* Prominent Editorial Name Display */}
+            <motion.p
+              initial={{ opacity: 0, y: 20 }}
+              animate={{ opacity: 1, y: 0 }}
+              transition={{ duration: 0.72, delay: 0.05, ease: [0.22, 1, 0.36, 1] }}
+              className="font-display text-[2.9rem] font-medium leading-[1.02] tracking-[-0.03em] text-[#30252B] sm:text-[3.85rem] lg:text-[4.45rem]"
+            >
+              Sehaj <span className="italic text-[#8F435D]">Kaur</span>
+            </motion.p>
 
             <motion.h1
               initial={{ opacity: 0, y: 24 }}
               animate={{ opacity: 1, y: 0 }}
-              transition={{ duration: 0.8, delay: 0.08, ease: [0.22, 1, 0.36, 1] }}
-              className="font-display text-[2.65rem] font-normal leading-[1.08] tracking-[-0.025em] text-[#30252B] sm:text-[3.7rem] lg:text-[4.35rem]"
+              transition={{ duration: 0.8, delay: 0.12, ease: [0.22, 1, 0.36, 1] }}
+              className="mt-4 font-display text-[2rem] font-normal leading-[1.12] tracking-[-0.02em] text-[#30252B] sm:text-[2.65rem] lg:text-[3rem]"
             >
               Creating{' '}
-              <span className="italic text-[#8F435D]">digital</span>
-              <br />
-              identities that
-              <br />
-              leave an{' '}
+              <span className="italic text-[#8F435D]">digital</span> identities
+              <br className="hidden sm:inline" /> that leave an{' '}
               <span className="relative inline-block italic text-[#8F435D]">
                 impression.
                 {/* Delicate hand-drawn underline accent */}
@@ -133,8 +140,8 @@ export const Hero: React.FC = () => {
             </motion.div>
           </div>
 
-          {/* RIGHT: Exact Uploaded Portrait in Organic Editorial Arch Frame */}
-          <div className="relative order-1 mx-auto w-full max-w-[360px] sm:max-w-[400px] lg:order-2 lg:col-span-5 lg:max-w-[420px]">
+          {/* RIGHT: Exact Uploaded Portrait in Compact Organic Editorial Arch Frame */}
+          <div className="relative order-1 mx-auto w-full max-w-[270px] sm:max-w-[300px] lg:order-2 lg:col-span-5 lg:max-w-[325px]">
             {/* Soft layered blush backdrop shape */}
             <motion.div
               initial={{ opacity: 0, scale: 0.9 }}
@@ -182,7 +189,7 @@ export const Hero: React.FC = () => {
               transition={{ duration: 0.95, delay: 0.12, ease: [0.22, 1, 0.36, 1] }}
               className="portrait-arch relative z-10 overflow-hidden border-[5px] border-white bg-[#F8E9EB] shadow-editorial-hover"
             >
-              <div className="relative aspect-[3/4] w-full overflow-hidden bg-[#EFE6E3]">
+              <div className="relative aspect-[4/4.7] w-full overflow-hidden bg-[#EFE6E3]">
                 <img
                   src={imgSrc}
                   alt={SITE_CONFIG.heroPortraitAlt}
@@ -193,7 +200,7 @@ export const Hero: React.FC = () => {
                   }}
                   className={`block h-full w-full object-cover transition-transform duration-500 ease-out ${
                     portraitMode === 'editorial'
-                      ? 'origin-[56%_52%] scale-[1.58] object-center'
+                      ? 'origin-[56%_48%] scale-[1.52] object-center'
                       : 'origin-center scale-100 object-center'
                   }`}
                 />

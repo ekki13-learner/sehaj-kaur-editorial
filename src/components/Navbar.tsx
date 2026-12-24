@@ -106,12 +106,12 @@ export const Navbar: React.FC = () => {
               e.preventDefault();
               handleNavClick('home');
             }}
-            className="group flex items-center gap-2.5 text-[#30252B]"
+            className="group flex items-center gap-3 text-[#30252B]"
           >
-            <span className="flex h-8 w-8 items-center justify-center rounded-full bg-[#F8E9EB] font-display text-sm font-medium italic text-[#8F435D] ring-1 ring-[#D9AEB9]/60 transition-transform duration-300 group-hover:rotate-6">
+            <span className="flex h-9 w-9 items-center justify-center rounded-full bg-[#F8E9EB] font-display text-[15px] font-medium italic text-[#8F435D] ring-1 ring-[#D9AEB9]/60 transition-transform duration-300 group-hover:rotate-6">
               {SITE_CONFIG.monogram}
             </span>
-            <span className="font-display text-lg font-medium tracking-[-0.02em] sm:text-xl">
+            <span className="font-display text-xl font-medium tracking-[-0.02em] sm:text-[1.45rem]">
               Sehaj <span className="italic text-[#8F435D]">Kaur</span>
             </span>
           </a>
