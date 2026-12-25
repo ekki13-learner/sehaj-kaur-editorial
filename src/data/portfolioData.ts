@@ -82,7 +82,7 @@ export const SITE_CONFIG = {
   title: 'Social Media Manager, Content Creator & Brand Presence Strategist',
   location: 'Faridabad, Haryana, India',
   availability: 'Available for Select Projects & Opportunities',
-  email: 'sehajjot0584@gmail.com',
+  email: 'workwithsehajj@gmail.com',
   phoneDisplay: '+91 7217809587',
   phoneHref: '+917217809587',
   linkedinUrl: 'https://www.linkedin.com/in/sehaj-kaur-8226a830a/',
